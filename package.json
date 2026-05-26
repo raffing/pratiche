@@ -1,0 +1,30 @@
+{
+  "name": "pratiche",
+  "private": true,
+  "version": "0.1.0",
+  "main": "src/main/index.ts",
+  "scripts": {
+    "dev": "concurrently \"vite --port 5173 --strictPort\" \"wait-on http://localhost:5173 && electron -r ts-node/register .\"",
+    "build": "tsc && vite build",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zustand": "^4.4.0",
+    "zod": "^3.23.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "concurrently": "^8.2.0",
+    "electron": "^26.5.0",
+    "esbuild": "^0.19.4",
+    "ts-node": "11.0.0-beta.1",
+    "typescript": "^6.0.0",
+    "vite": "^5.4.1",
+    "wait-on": "^7.0.3"
+  }
+}
